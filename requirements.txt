@@ -1,0 +1,27 @@
+# Core (zero hard dependencies for the RAG library itself)
+pytest>=7.0
+
+# Server (required to run the UI)
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+pydantic>=2.0
+
+# Optional provider backends — install what you'll use
+# Anthropic
+# anthropic>=0.34
+
+# OpenAI / Azure OpenAI (same package handles both)
+# openai>=1.0
+
+# Voyage AI embeddings
+# voyageai>=0.2
+
+# Local embeddings
+# sentence-transformers>=2.2
+
+# Vector store
+# faiss-cpu>=1.7
+
+# Optional: YAML loader (a stdlib fallback parser is included)
+# pyyaml>=6.0
